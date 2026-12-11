@@ -17,7 +17,7 @@
     "onnxruntime-web": "^1.31.1"
   },
   "devDependencies": {
-    "@types/chrome": "^0.3.7",
+    "@types/chrome": "^0.3.10",
     "@types/node": "^26.6.6",
     "@types/puppeteer": "^7.0.4",
     "coi-serviceworker": "^0.1.7",
